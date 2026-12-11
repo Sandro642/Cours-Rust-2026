@@ -37,6 +37,7 @@
       <sourceFolder url="file://$MODULE_DIR$/advanced_traits/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/unsafe_rust/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/advanced_types/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/advanced_functions/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/guessing_game/target" />
       <excludeFolder url="file://$MODULE_DIR$/variables/target" />
       <excludeFolder url="file://$MODULE_DIR$/functions/target" />
@@ -72,6 +73,7 @@
       <excludeFolder url="file://$MODULE_DIR$/advanced_traits/target" />
       <excludeFolder url="file://$MODULE_DIR$/unsafe_rust/target" />
       <excludeFolder url="file://$MODULE_DIR$/advanced_types/target" />
+      <excludeFolder url="file://$MODULE_DIR$/advanced_functions/target" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
